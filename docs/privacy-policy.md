@@ -1,4 +1,5 @@
 ---
+layout: default
 title: SplitKin Privacy Policy
 description: How SplitKin stores, protects, and handles your information.
 ---

@@ -1,4 +1,5 @@
 ---
+layout: default
 title: SplitKin Terms and Conditions
 description: The terms that apply when you use SplitKin.
 ---
