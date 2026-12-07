@@ -1,5 +1,6 @@
 ---
 title: SplitKin Privacy Policy
+description: How SplitKin stores, protects, and handles your information.
 ---
 
 # SplitKin Privacy Policy
@@ -7,6 +8,14 @@ title: SplitKin Privacy Policy
 **Effective date:** December 7, 2026
 
 **Last updated:** December 7, 2026
+
+> **Privacy at a glance**
+>
+> SplitKin is built to work offline. Your expense records stay on your device
+> unless you explicitly choose to export or back them up using a service such
+> as Google Drive or iCloud.
+
+[View Terms and Conditions](terms-and-conditions.html)
 
 This Privacy Policy explains how **Amatya Milan** (“we,” “us,” or “our”)
 handles information when you use the SplitKin mobile application
@@ -110,3 +119,4 @@ new effective date.
 
 **Publisher:** Amatya Milan  
 **Email:** [amatyamilan@hotmail.com](mailto:amatyamilan@hotmail.com)
+

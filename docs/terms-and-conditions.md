@@ -1,5 +1,6 @@
 ---
 title: SplitKin Terms and Conditions
+description: The terms that apply when you use SplitKin.
 ---
 
 # SplitKin Terms and Conditions
@@ -7,6 +8,13 @@ title: SplitKin Terms and Conditions
 **Effective date:** December 7, 2026
 
 **Last updated:** December 7, 2026
+
+> **In short**
+>
+> SplitKin helps you organize shared expenses. It does not move money or
+> replace your own review of balances, calculations, or settlements.
+
+[View Privacy Policy](privacy-policy.html)
 
 These Terms and Conditions (“Terms”) govern your use of the SplitKin mobile
 application (“SplitKin” or the “app”), provided by **Amatya Milan** (“we,”
@@ -115,3 +123,4 @@ jurisdiction, subject to applicable law.
 
 **Publisher:** Amatya Milan  
 **Email:** [amatyamilan@hotmail.com](mailto:amatyamilan@hotmail.com)
+
