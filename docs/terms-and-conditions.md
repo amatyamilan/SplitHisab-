@@ -39,8 +39,7 @@ You agree to:
 
 - provide information that you have the right to use;
 - obtain permission before entering another person’s personal information;
-- keep your device, Google or Apple account, exported files, and backup
-  password secure;
+- keep your device, Google or Apple account, and exported backup files secure;
 - use SplitKin only for lawful purposes; and
 - avoid attempting to disrupt, reverse engineer, abuse, or misuse the app or
   its connected services.
@@ -51,9 +50,9 @@ You remain responsible for data that you enter, export, share, or upload.
 
 Backup and sharing features are optional. You choose the destination for
 exported files and are responsible for the security and availability of any
-file stored outside the app. A backup password cannot be recovered by
-SplitKin. We are not responsible for data lost because a password is lost,
-an external service is unavailable, or a backup file is deleted or damaged.
+file stored outside the app. SplitKin backup files are not currently encrypted
+or password-protected. We are not responsible for data lost because an
+external service is unavailable or a backup file is deleted or damaged.
 
 Google Drive, iCloud, Google Play, Apple App Store, advertising services, and
 other third-party services are governed by their own terms and policies.
@@ -124,4 +123,3 @@ jurisdiction, subject to applicable law.
 
 **Publisher:** Amatya Milan  
 **Email:** [amatyamilan@hotmail.com](mailto:amatyamilan@hotmail.com)
-

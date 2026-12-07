@@ -46,9 +46,10 @@ operate a server that stores your expense records.
 
 Backup features are optional and are used only when you initiate them.
 
-- **Device backup:** You may export an encrypted backup file to your device
-  or share it with another application. You choose where that file is stored
-  or sent. SplitKin does not control the recipient or its privacy practices.
+- **Device backup:** You may export a backup file to your device or share it
+  with another application. The current backup format is not password-protected
+  or encrypted. You choose where that file is stored or sent. SplitKin does
+  not control the recipient or its privacy practices.
 - **Google Drive backup:** If you connect Google Drive, SplitKin uses Google
   Sign-In and Google Drive to upload and restore backup files in your Google
   Drive. Google may process your account and Drive information under its own
@@ -56,9 +57,11 @@ Backup features are optional and are used only when you initiate them.
 - **iCloud backup:** Where supported and enabled, backup files may be stored
   using Apple iCloud. Apple’s privacy policy applies to Apple’s processing.
 
-Backup files are encrypted by SplitKin before upload or export. The password
-is not sent to us and cannot be recovered by SplitKin. Anyone who obtains both
-an encrypted backup file and its password may be able to access its contents.
+Backup files are not encrypted or password-protected by SplitKin. They contain
+your exported app data in a portable archive format. A checksum is included to
+detect accidental corruption, but it does not prevent anyone who obtains the
+file from reading its contents. Anyone who obtains a backup file may be able
+to access the data in it.
 
 ## Advertising and purchases
 
@@ -105,10 +108,10 @@ through the app.
 
 ## Security
 
-We use local storage and encrypted backup archives to reduce unnecessary
-exposure of your data. No method of storage or transmission is completely
-secure, and you are responsible for protecting your device, account, and
-backup password.
+We use local storage and validate backup archives before restoring them. Backup
+files are not currently encrypted or password-protected, so you are responsible
+for protecting your device, accounts, and exported backup files. No method of
+storage or transmission is completely secure.
 
 ## Changes to this policy
 
@@ -120,4 +123,3 @@ new effective date.
 
 **Publisher:** Amatya Milan  
 **Email:** [amatyamilan@hotmail.com](mailto:amatyamilan@hotmail.com)
-
