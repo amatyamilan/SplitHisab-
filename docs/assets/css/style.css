@@ -1,13 +1,13 @@
 :root {
   color-scheme: light;
-  --ink: #191a35;
-  --muted: #626782;
+  --ink: #12132b;
+  --muted: #5b607e;
   --brand: #5b5bd6;
   --brand-dark: #3b3ba8;
-  --soft: #f0f0ff;
-  --line: #e5e7f0;
+  --soft: #ececff;
+  --line: #e6e8f2;
   --paper: #ffffff;
-  --background: #f7f7fb;
+  --background: #f5f5fa;
 }
 
 * {
@@ -18,7 +18,8 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--background);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
   font-size: 16px;
   line-height: 1.7;
 }
@@ -41,7 +42,7 @@ body {
 
 .brand {
   font-size: 1.25rem;
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 
@@ -82,6 +83,7 @@ h2,
 h3 {
   line-height: 1.25;
   letter-spacing: -0.025em;
+  font-weight: 700;
 }
 
 h1 {
