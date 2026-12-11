@@ -6,17 +6,17 @@ description: How SplitHisab stores, protects, and handles your information.
 
 # SplitHisab Privacy Policy
 
-**Effective date:** December 7, 2026
+**Effective date:** December 10, 2026
 
-**Last updated:** December 7, 2026
+**Last updated:** December 10, 2026
+
+**Version:** 2
 
 > **Privacy at a glance**
 >
 > SplitHisab is built to work offline. Your expense records stay on your device
 > unless you explicitly choose to export or back them up using a service such
 > as Google Drive or iCloud.
-
-[View Terms and Conditions](terms-and-conditions.html)
 
 This Privacy Policy explains how **Amatya Milan** (“we,” “us,” or “our”)
 handles information when you use the SplitHisab mobile application
@@ -32,15 +32,53 @@ explicitly choose to create or restore a backup using a service you select.
 
 SplitHisab may store the following information locally on your device:
 
-- event names, dates, locations, and notes;
+- group names, notes, and preferences;
 - participant/member names and amounts;
 - expenses, allocations, settlements, and report data;
 - your selected currency and app preferences;
-- a payment QR image and optional service label that you choose to add; and
-- information needed to remember a locally cached premium entitlement.
+- a payment QR image and optional service label that you choose to add;
+- bookkeeping data used to keep your records consistent, such as unique record
+  identifiers, created and updated times (stored in UTC and shown in your
+  device time zone), a random device identifier generated on your device, and
+  short deletion records that are removed automatically after 90 days.
+
+None of this bookkeeping data leaves your device unless you include it in a
+backup that you choose to create.
 
 This information is stored in SplitHisab’s local database. We do not receive or
 operate a server that stores your expense records.
+
+## Local database size and storage warnings
+
+SplitHisab uses a local SQLite database. The default release configuration
+limits that database to approximately 200 MB to reduce the risk of excessive
+memory use and app freezes on mobile devices. The app begins showing a storage
+warning approximately 5 MB before that limit and may restrict normal use after
+the limit is reached.
+
+The limit applies to the raw local SQLite database, not the compressed backup
+file. Database size depends on the number of groups, members, expenses,
+allocations, settlements, notes, and other records. You are responsible for
+creating backups and removing or archiving data before the limit is reached.
+
+## Camera and photo access
+
+Adding a payment QR image uses your device photo picker or camera only when
+you choose to add one. The image is stored in the local database. SplitHisab
+does not upload it anywhere; it is included in a backup only if you create one.
+
+## Contacts access
+
+Contacts access is optional. If you allow it, SplitHisab reads contact names
+and phone numbers on your device to suggest member information while you add
+members. Contact data is read locally and is not uploaded to SplitHisab or
+stored as a contact record by the app.
+
+If you select a suggestion and save it as a group member, the selected name
+and phone number become member data stored in the local database. That member
+data may be included in a backup or sharing action that you explicitly start.
+You can deny or revoke contacts access in the device settings; manual member
+entry remains available without it.
 
 ## Backups and third-party services
 
@@ -63,20 +101,51 @@ detect accidental corruption, but it does not prevent anyone who obtains the
 file from reading its contents. Anyone who obtains a backup file may be able
 to access the data in it.
 
+Backups can be large and may require temporary device memory while they are
+created, uploaded, downloaded, or restored. A backup is accepted only when it
+matches a supported database schema and passes integrity checks. Backup and
+restore availability can depend on the device, available storage, network
+connection, and the selected third-party provider.
+
+## Crash log
+
+SplitHisab does not use any third-party crash reporting or analytics service.
+If the app hits an unexpected error, it writes a short entry to a private log
+file on your device. An entry contains the time, app version, operating
+system, error type, a shortened and sanitized error message and stack trace,
+and the general screen name. Names, amounts, phone numbers, email addresses,
+and identifiers are removed or masked before the entry is written, and the log
+is excluded from backups.
+
+The log keeps at most 50 entries (about 256 KB) and nothing older than 30 days.
+It is never sent automatically. After a crash the app may offer to send a
+report; the report contains the latest 50 entries, is compressed, and is
+shared only when you choose to send it by email or another app (or share it as
+text). You can turn crash logging off or clear the log at any time in
+Settings > Diagnostics, and Delete all data also clears it.
+
+## Analytics
+
+SplitHisab does not collect usage analytics. We therefore cannot tell how many
+people use the app beyond figures provided by the app stores.
+
 ## Advertising
 
-SplitHisab uses Google Mobile Ads (AdMob), including banner and optional
-rewarded advertisements. Google and its partners may process information such
-as advertising identifiers, device information, approximate location, and ad
-interaction information according to their policies and your device or
-consent settings. SplitHisab does not sell subscriptions, in-app products, or
-other merchandise.
+The release covered by this policy does not initialize Google Mobile Ads
+(AdMob), display advertisements, or request advertising-related information.
+We may enable AdMob in a future release or configuration. If that happens,
+Google and its partners may process information such as advertising
+identifiers, device information, approximate location, and ad interaction
+information according to their policies and your device or consent settings.
+SplitHisab does not sell subscriptions, in-app products, or other merchandise
+in this release.
 
 ## Network connections
 
-SplitHisab may connect to the internet to load advertisements, communicate with
-the app store, check whether a network is available, authenticate with Google
-for an optional Drive backup, and upload or download backups that you request.
+SplitHisab may connect to the internet to communicate with the app store, check
+whether a network is available, authenticate with Google for an optional Drive
+backup, and upload or download backups that you request. The release covered
+by this policy does not connect to AdMob because advertising is disabled.
 Your locally entered expense data is not sent to SplitHisab’s servers because
 we do not operate such a server.
 

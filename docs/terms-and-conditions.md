@@ -6,16 +6,16 @@ description: The terms that apply when you use SplitHisab.
 
 # SplitHisab Terms and Conditions
 
-**Effective date:** December 7, 2026
+**Effective date:** December 10, 2026
 
-**Last updated:** December 7, 2026
+**Last updated:** December 10, 2026
+
+**Version:** 2
 
 > **In short**
 >
 > SplitHisab helps you organize shared expenses. It does not move money or
 > replace your own review of balances, calculations, or settlements.
-
-[View Privacy Policy](privacy-policy.html)
 
 These Terms and Conditions (“Terms”) govern your use of the SplitHisab mobile
 application (“SplitHisab” or the “app”), provided by **Amatya Milan** (“we,”
@@ -38,13 +38,30 @@ settlements, and reports before relying on them.
 You agree to:
 
 - provide information that you have the right to use;
-- obtain permission before entering another person’s personal information;
+- obtain permission or have another lawful basis before entering another
+  person’s personal information, including contact details;
+- only enable or use contacts access when you are authorized to do so, and
+  review contact suggestions before saving them as group members;
 - keep your device, Google or Apple account, and exported backup files secure;
 - use SplitHisab only for lawful purposes; and
 - avoid attempting to disrupt, reverse engineer, abuse, or misuse the app or
   its connected services.
 
 You remain responsible for data that you enter, export, share, or upload.
+
+## Local storage limits
+
+SplitHisab stores its records in a local SQLite database. The default release
+configuration limits that database to approximately 200 MB, with warnings
+beginning approximately 5 MB before the limit. This limit is an operational
+safeguard for mobile devices and is not a guarantee of available device
+storage or application performance.
+
+If the limit is reached, SplitHisab may restrict normal use until you create a
+backup and remove or archive data. You are responsible for monitoring warnings,
+maintaining sufficient device storage, and backing up data before reaching the
+limit. We do not guarantee that data can always be recovered if the device
+runs out of storage, the database becomes damaged, or a backup is unavailable.
 
 ## Backups and sharing
 
@@ -54,13 +71,27 @@ file stored outside the app. SplitHisab backup files are not currently encrypted
 or password-protected. We are not responsible for data lost because an
 external service is unavailable or a backup file is deleted or damaged.
 
+Backups may require substantial temporary memory and storage while they are
+created, uploaded, downloaded, or restored. Restore files must use a supported
+database schema and pass integrity checks. A compressed backup file may be
+smaller or larger than the local SQLite database it represents.
+
 Google Drive, iCloud, Google Play, Apple App Store, advertising services, and
 other third-party services are governed by their own terms and policies.
 
+## Crash reports
+
+SplitHisab keeps a limited on-device error log to help diagnose problems. It is
+shared only if you choose to send it to us. See the Privacy Policy for what the
+log contains and how to turn it off or clear it.
+
 ## Advertising
 
-The app may display advertisements, including rewarded advertisements.
-SplitHisab does not sell subscriptions, in-app products, or other merchandise.
+The release covered by these Terms does not display advertisements, including
+rewarded advertisements. We may enable advertising in a future release or
+configuration, in which case the applicable advertising providers’ terms and
+policies will apply. SplitHisab does not sell subscriptions, in-app products,
+or other merchandise in this release.
 
 ## Intellectual property
 
