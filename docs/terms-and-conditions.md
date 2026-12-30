@@ -6,11 +6,11 @@ description: The terms that apply when you use SplitHisab.
 
 # SplitHisab Terms and Conditions
 
-**Effective date:** December 10, 2026
+**Effective date:** December 30, 2026
 
-**Last updated:** December 10, 2026
+**Last updated:** December 30, 2026
 
-**Version:** 2
+**Version:** 4
 
 > **In short**
 >
@@ -27,7 +27,12 @@ If you do not agree, do not use the app.
 SplitHisab is an offline-first tool for recording group expenses, allocating
 costs, calculating balances, recording settlements, and generating reports.
 It is provided for personal organizational use. SplitHisab does not process
-payments, hold money, or transfer money between users.
+payments, hold money, or transfer money between users. It does not sell
+subscriptions, in-app products, or other merchandise.
+
+The published app does not provide automated receipt recognition. Receipt
+photos are stored locally and are not sent to an AI or other online recognition
+service.
 
 Calculations are based on the information and choices you enter. You are
 responsible for reviewing amounts, currency settings, allocations, rounding,
@@ -53,7 +58,7 @@ You remain responsible for data that you enter, export, share, or upload.
 
 SplitHisab stores its records in a local SQLite database. The default release
 configuration limits that database to approximately 200 MB, with warnings
-beginning approximately 5 MB before the limit. This limit is an operational
+beginning approximately 50 MB before the limit. This limit is an operational
 safeguard for mobile devices and is not a guarantee of available device
 storage or application performance.
 
@@ -76,22 +81,14 @@ created, uploaded, downloaded, or restored. Restore files must use a supported
 database schema and pass integrity checks. A compressed backup file may be
 smaller or larger than the local SQLite database it represents.
 
-Google Drive, iCloud, Google Play, Apple App Store, advertising services, and
-other third-party services are governed by their own terms and policies.
+Google Drive, iCloud, Google Play, Apple App Store, and other third-party
+services are governed by their own terms and policies.
 
 ## Crash reports
 
 SplitHisab keeps a limited on-device error log to help diagnose problems. It is
 shared only if you choose to send it to us. See the Privacy Policy for what the
 log contains and how to turn it off or clear it.
-
-## Advertising
-
-The release covered by these Terms does not display advertisements, including
-rewarded advertisements. We may enable advertising in a future release or
-configuration, in which case the applicable advertising providers’ terms and
-policies will apply. SplitHisab does not sell subscriptions, in-app products,
-or other merchandise in this release.
 
 ## Intellectual property
 
@@ -107,9 +104,8 @@ You retain ownership of information and content that you enter into SplitHisab.
 ## Availability and changes
 
 We may modify, suspend, or discontinue features, including backup providers,
-advertisements, and premium features, at any time. We do not guarantee that
-SplitHisab or any third-party service will always be available, error-free, or
-compatible with every device or operating-system version.
+at any time. We do not guarantee that SplitHisab or any third-party service
+will always be available, error-free, or compatible with every device or operating-system version.
 
 ## Disclaimer
 
